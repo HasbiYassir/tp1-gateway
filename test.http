@@ -1,0 +1,67 @@
+
+# curl http://localhost:8083/soutenances
+GET http://localhost:8083/soutenances
+
+###
+
+# curl -X POST http://localhost:8083/soutenances
+#  -H "Content-Type: application/json"
+#  -d '{
+#    "doctorantId": 1,
+#    "sujet": "IA et santé",
+#    "manuscritUrl": "http://files/these.pdf",
+#    "nbArticles": 3,
+#    "heuresFormation": 200
+#  }'
+POST http://localhost:8083/soutenances
+Content-Type: application/json
+
+{
+  "doctorantId": 1,
+  "sujet": "IA et santé",
+  "manuscritUrl": "http://files/these.pdf",
+  "nbArticles": 3,
+  "heuresFormation": 200
+}
+
+###
+
+# curl -X PUT http://localhost:8083/soutenances/1/valider
+PUT http://localhost:8083/soutenances/1/valider
+
+###
+
+# curl -X PUT http://localhost:8083/soutenances/1/planifier
+#  -H "Content-Type: application/json"
+#  -d '{
+#    "dateSoutenance": "2025-12-15",
+#    "jury": "Pr. Benomar, Pr. Tazi, Dr. Idrissi"
+#  }'
+PUT http://localhost:8083/soutenances/1/planifier
+Content-Type: application/json
+
+{
+  "dateSoutenance": "2025-12-15",
+  "jury": "Pr. Benomar, Pr. Tazi, Dr. Idrissi"
+}
+
+###
+
+# curl -X POST http://localhost:8084/test/event
+#  -H "Content-Type: application/json"
+#  -d '{
+#    "email": "doctorant@univ.ma",
+#    "subject": "Inscription validée",
+#    "message": "Votre inscription a été validée."
+#  }'
+POST http://localhost:8084/test/event
+Content-Type: application/json
+
+{
+  "email": "doctorant@univ.ma",
+  "subject": "Inscription validée",
+  "message": "Votre inscription a été validée."
+}
+
+###
+

@@ -8,7 +8,9 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="api-gateway" />
+        <module name="soutenance-service" />
         <module name="eureka-server" />
+        <module name="notification-service" />
       </profile>
       <profile name="Annotation profile for TP1 Gateway - Parent" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
@@ -31,6 +33,8 @@
       <module name="api-gateway" options="-parameters" />
       <module name="eureka-server" options="-parameters" />
       <module name="inscription-service" options="-parameters" />
+      <module name="notification-service" options="-parameters" />
+      <module name="soutenance-service" options="-parameters" />
       <module name="user-service" options="-parameters" />
     </option>
   </component>
